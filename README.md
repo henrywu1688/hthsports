@@ -1,9 +1,7 @@
 # hthsports
 华体会体育：引领娱乐行业革新的多元化平台
 
-我们的官方网址：
-https://hthsports.co/  
-https://www.hthsports.cc/
+我们的官方网址：https://hthsports.co/  https://www.hthsports.cc/
 
 随着全球在线娱乐行业的快速发展，越来越多的玩家开始寻求多样化的娱乐体验。而在这个竞争激烈的市场中，华体会体育凭借其强大的技术支撑、丰富的服务内容以及全球化的发展战略，迅速从众多娱乐平台中脱颖而出，成为全球玩家的热门选择之一。
 
@@ -58,6 +56,5 @@ https://www.hthsports.cc/
 结语
 
 作为一个领先的综合娱乐平台，华体会体育凭借其多元化的娱乐服务、技术创新和全球化布局，已经在全球娱乐行业中占据了一席之地。未来，随着平台不断推出新的创新功能和服务，华体会体育无疑将继续引领行业的发展，为全球用户带来更加丰富、安全和有趣的娱乐体验。
-我们的官方网址：
-https://hthsports.co/  
-https://www.hthsports.cc/
+
+我们的官方网址：https://hthsports.co/  https://www.hthsports.cc/
